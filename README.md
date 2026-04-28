@@ -1,23 +1,19 @@
 # Hello World Python
 
-Meu primeiro projeto usando Python, Linux Terminal, Git e GitHub.
+Meu primeiro projeto usando Python, Linux, Git e GitHub.
 
-## Objetivo
-Praticar:
+## Como executar
 
-- comandos Linux
-- criação de estrutura de projeto
-- Git
-- GitHub
-- Python básico
-
-## Executar
 ```bash
 python3 src/main.py
 
-Salvar:
+---
 
-```bash
-Ctrl + O
-Enter
-Ctrl + X
+## ⚠️ IMPORTANTE
+
+Remova COMPLETAMENTE:
+
+```text id="c9w1e7"
+<<<<<<< HEAD
+=======
+>>>>>>> main
